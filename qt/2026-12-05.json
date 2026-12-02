@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-05",
+  "passageRef": "2026-12-05 본문",
+  "title": "2026-12-05 오늘의 QT",
+  "hymn": "🎵 오늘의 찬송은 두란노 생명의 삶을 참고하세요",
+  "initialAmen": 0,
+  "sourceType": "자동 피드 동기화",
+  "todayPrayer": "10. 짧은 기도",
+  "sections": [],
+  "coreSummary": "1. 본문의 핵심 주제 — 본문 전체를 1~2문장으로 쉽게 요약",
+  "coreMessage": "1. 가장 중요한 영적 메시지 1~2문장",
+  "structureRows": [
+    {
+      "range": "단락 범위",
+      "theme": "단락 제목",
+      "msg": "내용과 핵심 의미 간단 설명"
+    }
+  ],
+  "commentaryOverview": "3. 역사적·신학적 배경",
+  "commentaryDetails": [
+    {
+      "title": "① 소제목 (절 범위)",
+      "bullets": [
+        "중요 절·표현 설명, 앞뒤 문맥, 반전·반복·대조, 다른 해석 구분 등"
+      ]
+    }
+  ],
+  "godAttributes": [
+    {
+      "name": "하나님의 성품/사역 이름",
+      "desc": "쉬운 설명과 근거 절"
+    }
+  ],
+  "christConnection": "6. 신약 및 예수 그리스도와의 자연스러운 구속사적 연결",
+  "meditationPoints": [
+    {
+      "title": "묵상 포인트 제목",
+      "desc": "설명",
+      "question": "현실적인 적용 질문 1개"
+    }
+  ],
+  "keyVerses": [
+    {
+      "ref": "책 장:절 (번역본 명시)",
+      "text": "정확한 성경 인용구",
+      "why": "이 구절이 중요한 이유"
+    }
+  ],
+  "oneLiner": "9. 오늘의 묵상 한 문장",
+  "shortPrayer": "10. 짧은 기도",
+  "smallGroupQuestions": [
+    "소그룹 쉬운 나눔 질문 1",
+    "소그룹 쉬운 나눔 질문 2",
+    "소그룹 쉬운 나눔 질문 3"
+  ],
+  "sermonOutline": {
+    "theme": "설교 핵심 제목",
+    "flow": "본문의 논리적 흐름",
+    "points": [
+      "설교 대지 1",
+      "설교 대지 2",
+      "설교 대지 3"
+    ],
+    "application": "예화 및 적용 방향"
+  },
+  "soonjangGuide": {
+    "verses": "1) 마음에 와닿은 말씀 1~2절",
+    "realized": "2) 말씀을 통해 깨달은 점",
+    "application": "3) 내 삶과 순장 섬김에 대한 적용",
+    "prayers": [
+      "4) 공동체가 함께 기도할 기도제목 1",
+      "기도제목 2"
+    ]
+  },
+  "words": [
+    {
+      "heb": "원어 표기 (발음)",
+      "verse": "장:절",
+      "meaning": "쉬운 뜻",
+      "desc": "문맥 속 의미"
+    }
+  ],
+  "questions": [
+    {
+      "title": "1. 적용 질문 제목",
+      "question": "질문",
+      "action": "오늘의 실천 가이드",
+      "sample": "예시 묵상 답안"
+    }
+  ],
+  "samplePrayer": "개인 QT 다이어리용 맞춤형 묵상 기도문"
+}
